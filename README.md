@@ -39,4 +39,4 @@ Ansh Rathod, Ayush Sharma, Atharva Thube, Balkrishna Yadav
 
 ## Contact
 
-Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/anshrathod01/).
+Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/ayushrsharma/).
